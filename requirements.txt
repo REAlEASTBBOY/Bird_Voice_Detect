@@ -1,0 +1,18 @@
+# Python 3.12–3.13 recommended. Install from the repository root:
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# BirdCODE inference code is pinned to the commit used for this project.
+# It brings PyTorch, torchmetrics, librosa, soundfile, pandas, etc.
+sound-event-detection @ git+https://github.com/earthspecies/sound-event-detection.git@648ad5545f9d3f5b00b81cb248746c4c448180c2
+
+# Web interface
+gradio==6.34.0
+matplotlib==3.11.2
+
+# Notebook / optional headless re-execution
+jupyterlab
+ipywidgets
+ipykernel
+nbformat
+nbclient

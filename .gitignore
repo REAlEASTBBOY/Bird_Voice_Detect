@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+
+# Large downloads / caches (everything reproducible from scripts)
+work_data/
+.cache/
+.gradio/
+*.part
+
+# Optional local evaluation outputs
+artifacts/eval_runs/
+*.log
